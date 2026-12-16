@@ -4,7 +4,7 @@ speaker: Shengze Duan
 startTime: 2026-12-17T14:30
 duration: 60
 timezone: Asia/Jerusalem
-venue: RM 617, Amado
+venue: RM 919, Amado
 showTimezone: false
 status: published
 ---
